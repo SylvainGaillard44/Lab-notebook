@@ -18,7 +18,7 @@ tags: "Shrimp-Gambierdiscus-Heterocapsa-Exposure"
 - [ ] Read about feeding study _G. poly_: ratio, etc.
 - [ ] Count, centrifuge, and freeze dry cultures
 - [X] Start 10L _H. boha_
-- [ ] Prepare culture bags of _Gamb. poly._
+- [ ] Prepare culture bags of _Gamb. poly._ --> thursday
 
 # Once we get the postlarvae mid-Nov. or mid-Dec
 - [ ] Test feeding of larvae with pelleted cells of both dino. 
