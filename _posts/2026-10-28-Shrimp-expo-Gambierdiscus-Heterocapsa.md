@@ -21,7 +21,7 @@ tags: "Shrimp-Gambierdiscus-Heterocapsa-Exposure"
       --> 2 x 10 L cultures on 2026/11/26
 - [X] Prepare culture bags of _Gamb. poly._
       --> bleach + thio. 1L test before 10L. 2026/11/27
-      --> 10L started on 2026/12/01 
+      --> 5L started on 2026/12/02 
 
 # Once we get the postlarvae mid-Nov. or mid-Dec
 - [ ] Test feeding of larvae with pelleted cells of both dino. 
