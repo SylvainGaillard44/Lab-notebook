@@ -15,8 +15,8 @@ tags: "Shrimp-Gambierdiscus-Heterocapsa-Exposure"
 
 # Things to do/to test for the pilot exp. 
 - [X] Read about _H. boha_ lab. exposure
-- [ ] Read about feeding study _G. poly_: ratio, etc.
-- [ ] Count, centrifuge, and freeze dry cultures
+- [X] Read about feeding study _G. poly_: ratio, etc.
+- [ ] Count, centrifuge, and freeze dry cultures - thursday and friday 10 11 
 - [X] Start 10L _H. boha_
       --> 2 x 10 L cultures on 2026/11/26
 - [X] Prepare culture bags of _Gamb. poly._
@@ -31,4 +31,4 @@ tags: "Shrimp-Gambierdiscus-Heterocapsa-Exposure"
 - [ ] Add food in water for several minutes and look at phyto. cells in the water.
 - [X] Prepare cage/trap with Julien
 - [ ] Test expo. post larvae to food with _G. poly_ and _H. boha_ + direct expo to _H. boha_
-
+- [ ] Expose shrimp larvae in 50 mL tubes or small beaker to culture of _H. boha_ or pelleted (freeze dried?) cells
