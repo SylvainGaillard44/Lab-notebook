@@ -27,9 +27,13 @@ tags: "Shrimp-Gambierdiscus-Heterocapsa-Exposure"
 
 # Once we get the postlarvae mid-Nov. or mid-Dec
 - [X] Test survival in well plate of postlarvae - ok for 24h
-- [ ] Test feeding of larvae with pelleted cells of both dino. - ok for pelleted food, try with non toxic _Dunaliella_
-- [ ] Test expo. post larvae to food with _G. poly_ and _H. boha_ + direct expo to _H. boha_
-- [ ] Expose shrimp larvae in 50 mL tubes or small beaker to culture of _H. boha_ or pelleted (freeze dried?) cells
+- [X] Test feeding of larvae with pelleted cells of both dino. - ok for pelleted food, try with non toxic _Dunaliella_ 
+      --> no mortality
+- [X] Test expo. post larvae to food with _G. poly_ and _H. boha_ + direct expo to _H. boha_
+      --> important mortality when exposed to G. poly cells and freeze dried cells
+- [ ] Gradient of concentration of _G. poly_ 19PV93 (1000, 3000, and 6000 cells/mL) of cells, supernatant and sonicated cells (n=6)
+      
+
 - [ ] Prepare food for post larvae with crushed food pellet coated with the emulsion oil/water/freeze dried algae
 - [ ] Test toxicity of the prepared food (Metalg, Nantes)
 - [ ] Grind food and look under the microscope if I find the theoretical number of cells
