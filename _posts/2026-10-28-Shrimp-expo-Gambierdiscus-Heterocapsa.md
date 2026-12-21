@@ -24,6 +24,7 @@ tags: "Shrimp-Gambierdiscus-Heterocapsa-Exposure"
       --> bleach + thio. 1L test before 10L. 2026/11/27
       --> 5L started on 2026/12/02
       --> 10L started on 2026/12/15
+- [X] Prepare a culture of non toxic _Gambierdiscus_, _Gambierdiscus cheloniae_ 22PV123 
 
 # Once we get the postlarvae mid-Nov. or mid-Dec
 - [X] Test survival in well plate of postlarvae - ok for 24h
@@ -31,7 +32,8 @@ tags: "Shrimp-Gambierdiscus-Heterocapsa-Exposure"
       --> no mortality
 - [X] Test expo. post larvae to food with _G. poly_ and _H. boha_ + direct expo to _H. boha_
       --> important mortality when exposed to G. poly cells and freeze dried cells
-- [ ] Gradient of concentration of _G. poly_ 19PV93 (1000, 3000, and 6000 cells/mL) of cells, supernatant and sonicated cells (n=6)
+- [X] Test of oil + food pellet + freeze dried cells --> did not work great 
+- [X] Gradient of concentration of _G. poly_ 19PV93 (1000, 3000, and 5000 cells/mL) of cells, supernatant and sonicated cells (n=6)
       
 
 - [ ] Prepare food for post larvae with crushed food pellet coated with the emulsion oil/water/freeze dried algae
