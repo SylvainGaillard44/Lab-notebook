@@ -51,3 +51,19 @@ We will use Julien's cage and water bath to do the exposure
 One control (15 individual shrimps + food), G. poly fresh cells (1500 c mL) G. poly frozen cells (1500 c mL), H. boha fresh cells (75000 c mL) and H. boahe frozen cells (75000 c mL)
 Counting of _H. boha_ and _G. poly_
 
+2026/12/29: 
+
+Control, G. poly fresh, G. poly frozen, H. boha fresh, H. boha frozen 
+t= 0h, t= 3h, t= 6h, t= 12h, t= 18h, t= 24h, t= 30h, t= 36h, (t= 42 h), t= 48h 
+
+Before
+[ ] thaw frozen cells
+[ ] prepare system and acclimate shrimps
+[ ] count cultures of H. boha and G. poly 
+[ ] sample 3 x 5 mL of each (fresh cells and frozen) to prepare n=3 pellets and n=3 supernatants for toxin analyses
+[ ] prepare 1.5 mL Eppendorf for counting, 15 mL Falcon for dead animals, and 50 mL Falcon for pH 
+
+During
+[ ] sample dead animals for toxin analysis
+[ ] sample 2 x 1 mL of water for plankton enumeration
+[ ] sample a volume for pH measurement in a 50 mL Falcon 
