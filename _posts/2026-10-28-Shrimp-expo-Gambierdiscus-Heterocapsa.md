@@ -57,13 +57,13 @@ Control, G. poly fresh, G. poly frozen, H. boha fresh, H. boha frozen
 t= 0h, t= 3h, t= 6h, t= 12h, t= 18h, t= 24h, t= 30h, t= 36h, (t= 42 h), t= 48h 
 
 Before
-[ ] thaw frozen cells
-[ ] prepare system and acclimate shrimps
-[ ] count cultures of H. boha and G. poly 
-[ ] sample 3 x 5 mL of each (fresh cells and frozen) to prepare n=3 pellets and n=3 supernatants for toxin analyses
-[ ] prepare 1.5 mL Eppendorf for counting, 15 mL Falcon for dead animals, and 50 mL Falcon for pH 
+- [ ] thaw frozen cells
+- [ ] prepare system and acclimate shrimps
+- [ ] count cultures of H. boha and G. poly 
+- [ ] sample 3 x 5 mL of each (fresh cells and frozen) to prepare n=3 pellets and n=3 supernatants for toxin analyses
+- [ ] prepare 1.5 mL Eppendorf for counting, 15 mL Falcon for dead animals, and 50 mL Falcon for pH 
 
 During
-[ ] sample dead animals for toxin analysis
-[ ] sample 2 x 1 mL of water for plankton enumeration
-[ ] sample a volume for pH measurement in a 50 mL Falcon 
+- [ ] sample dead animals for toxin analysis
+- [ ] sample 2 x 1 mL of water for plankton enumeration
+- [ ] sample a volume for pH measurement in a 50 mL Falcon 
