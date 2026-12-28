@@ -44,6 +44,7 @@ tags: "Shrimp-Gambierdiscus-Heterocapsa-Exposure"
 - [ ] Add food in water for several minutes and look at phyto. cells in the water.
 - [X] Prepare cage/trap with Julien
 
+# Exposure experiment of shrimp postlarvae
 
 2026/12/28:
 We will use Julien's cage and water bath to do the exposure
