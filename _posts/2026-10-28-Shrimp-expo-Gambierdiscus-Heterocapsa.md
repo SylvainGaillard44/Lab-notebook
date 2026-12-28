@@ -24,7 +24,8 @@ tags: "Shrimp-Gambierdiscus-Heterocapsa-Exposure"
       --> bleach + thio. 1L test before 10L. 2026/11/27
       --> 5L started on 2026/12/02
       --> 10L started on 2026/12/15
-- [X] Prepare a culture of non toxic _Gambierdiscus_, _Gambierdiscus cheloniae_ 22PV123 
+- [X] Prepare a culture of non toxic _Gambierdiscus_, _Gambierdiscus cheloniae_ 22PV123
+- [ ] Prepare a culture of _Coolia_ PV90
 
 # Once we get the postlarvae mid-Nov. or mid-Dec
 - [X] Test survival in well plate of postlarvae - ok for 24h
@@ -34,6 +35,7 @@ tags: "Shrimp-Gambierdiscus-Heterocapsa-Exposure"
       --> important mortality when exposed to G. poly cells and freeze dried cells
 - [X] Test of oil + food pellet + freeze dried cells --> did not work great 
 - [X] Gradient of concentration of _G. poly_ 19PV93 (1000, 3000, and 5000 cells/mL) of cells, supernatant and sonicated cells (n=6)
+      --> mortality, especially in sonicated/frozen cells
       
 
 - [ ] Prepare food for post larvae with crushed food pellet coated with the emulsion oil/water/freeze dried algae
@@ -41,4 +43,10 @@ tags: "Shrimp-Gambierdiscus-Heterocapsa-Exposure"
 - [ ] Grind food and look under the microscope if I find the theoretical number of cells
 - [ ] Add food in water for several minutes and look at phyto. cells in the water.
 - [X] Prepare cage/trap with Julien
+
+
+2026/12/28:
+We will use Julien's cage and water bath to do the exposure
+One control (15 individual shrimps + food), G. poly fresh cells (1500 c mL) G. poly frozen cells (1500 c mL), H. boha fresh cells (75000 c mL) and H. boahe frozen cells (75000 c mL)
+Counting of _H. boha_ and _G. poly_
 
